@@ -1,0 +1,3 @@
+# Always use Linux style line endings, never Windows style.
+*.tsv text eol=lf
+*.md text eol=lf
