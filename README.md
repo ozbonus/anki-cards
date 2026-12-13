@@ -12,6 +12,6 @@ git update-index --skip-worktree input.tsv
 
 `.vscode/settings.json` contains some useful settings that'll ensure your tab key will ensure correct text formatting.
 
-`.vscode/extensions.json` will recommend the Rainbow CSV extension if it's not already installed. That one makes editing `iput.tsv` from within VS Code much simpler, so I strongly recommend it.
+`.vscode/extensions.json` will recommend the Rainbow CSV extension if it's not already installed. That one makes editing `input.tsv` from within VS Code much simpler, so I strongly recommend it.
 
 `.gitattributes` has a few lines that ensure Linux style line endings are always used, even in the extremely unfortunate case that this repo is every accessed on a Windows machine.
