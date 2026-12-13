@@ -1,0 +1,23 @@
+{
+  "chat.useAgentsMdFile": true,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": false,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "github.copilot.enable": {
+    "plaintext": false,
+    "tsv": false
+  },
+  "[tsv]": {
+    "editor.insertSpaces": false,
+    "editor.tabSize": 16,
+    "editor.renderWhitespace": "all",
+    "editor.wordWrap": "off"
+  },
+  "[plaintext]": {
+    "editor.insertSpaces": false,
+    "editor.renderWhitespace": "all"
+  }
+}
