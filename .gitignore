@@ -1,2 +1,6 @@
-input.txt
-output.tsv
+# Generated Anki TSV batches
+/output/
+
+# OS metadata
+.DS_Store
+Thumbs.db
